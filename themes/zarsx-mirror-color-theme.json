@@ -1,6 +1,6 @@
 {
   "$schema": "vscode://schemas/color-theme",
-  "name": "ZARSX Mirror",
+  "name": "Zarsx Mirror",
   "type": "dark",
   "semanticHighlighting": true,
   "colors": {

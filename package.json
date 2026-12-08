@@ -1,6 +1,6 @@
 {
   "name": "zarsx-mirror-theme",
-  "displayName": "ZARSX Mirror Theme",
+  "displayName": "Zarsx Mirror Theme",
   "description": "Dark 2026 with the iPhone Liquid Glass look - frosted glass panels, lit glass edges, cyan glass glow.",
   "version": "1.0.1",
   "publisher": "zarsx",
@@ -13,7 +13,7 @@
   "contributes": {
     "themes": [
       {
-        "label": "ZARSX Mirror",
+        "label": "Zarsx Mirror",
         "uiTheme": "vs-dark",
         "path": "./themes/zarsx-mirror-color-theme.json"
       }

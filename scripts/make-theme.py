@@ -1,4 +1,4 @@
-# "ZARSX Mirror" VS Code theme (owner 2026-12-08): his active "Dark 2026" with the iPhone Liquid Glass look - frosted navy glass panels,
+# "Zarsx Mirror" VS Code theme (owner 2026-12-08): his active "Dark 2026" with the iPhone Liquid Glass look - frosted navy glass panels,
 # light glass edges, cyan glass glow on focus and on the active tab, glass pop-ups. Syntax colours stay exactly as in Dark 2026.
 import json, os, sys, zipfile, io
 
@@ -60,7 +60,7 @@ for k, v in G.items():
         colors[k] = v
 
 theme = {
-    '$schema': 'vscode://schemas/color-theme', 'name': 'ZARSX Mirror', 'type': 'dark', 'semanticHighlighting': True,
+    '$schema': 'vscode://schemas/color-theme', 'name': 'Zarsx Mirror', 'type': 'dark', 'semanticHighlighting': True,
     'colors': dict(sorted(colors.items())), 'tokenColors': src['themeTokenColors'],
 }
 # the Dark 2026 semantic colours, as theme rules
@@ -76,15 +76,15 @@ if sem:
     theme['semanticTokenColors'] = sem
 
 pkg = {
-    'name': 'zarsx-mirror-theme', 'displayName': 'ZARSX Mirror Theme', 'description': 'Dark 2026 with the iPhone Liquid Glass look - frosted glass panels, lit glass edges, cyan glass glow.',
+    'name': 'zarsx-mirror-theme', 'displayName': 'Zarsx Mirror Theme', 'description': 'Dark 2026 with the iPhone Liquid Glass look - frosted glass panels, lit glass edges, cyan glass glow.',
     'version': '1.0.0', 'publisher': 'zarsx', 'engines': {'vscode': '^1.80.0'}, 'categories': ['Themes'],
-    'contributes': {'themes': [{'label': 'ZARSX Mirror', 'uiTheme': 'vs-dark', 'path': './themes/zarsx-mirror-color-theme.json'}]},
+    'contributes': {'themes': [{'label': 'Zarsx Mirror', 'uiTheme': 'vs-dark', 'path': './themes/zarsx-mirror-color-theme.json'}]},
 }
 manifest = f'''<?xml version="1.0" encoding="utf-8"?>
 <PackageManifest Version="2.0.0" xmlns="http://schemas.microsoft.com/developer/vsx-schema/2011" xmlns:d="http://schemas.microsoft.com/developer/vsx-schema-design/2011">
   <Metadata>
     <Identity Language="en-US" Id="zarsx-mirror-theme" Version="1.0.0" Publisher="zarsx" />
-    <DisplayName>ZARSX Mirror Theme</DisplayName>
+    <DisplayName>Zarsx Mirror Theme</DisplayName>
     <Description xml:space="preserve">{pkg['description']}</Description>
     <Categories>Themes</Categories>
     <Properties><Property Id="Microsoft.VisualStudio.Code.Engine" Value="^1.80.0" /></Properties>
