@@ -1,0 +1,48 @@
+{
+  "name": "zarsx-mirror-theme",
+  "displayName": "ZARSX Mirror Theme",
+  "description": "Dark 2026 with the iPhone Liquid Glass look - frosted glass panels, lit glass edges, cyan glass glow.",
+  "version": "1.0.1",
+  "publisher": "zarsx",
+  "engines": {
+    "vscode": "^1.80.0"
+  },
+  "categories": [
+    "Themes"
+  ],
+  "contributes": {
+    "themes": [
+      {
+        "label": "ZARSX Mirror",
+        "uiTheme": "vs-dark",
+        "path": "./themes/zarsx-mirror-color-theme.json"
+      }
+    ]
+  },
+  "__metadata": {
+    "installedTimestamp": 1796715462439,
+    "targetPlatform": "undefined",
+    "size": 37082
+  },
+  "license": "MIT",
+  "icon": "icon.png",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/ZarscoLTD/vscode-mirror-theme"
+  },
+  "homepage": "https://github.com/ZarscoLTD/vscode-mirror-theme#readme",
+  "bugs": {
+    "url": "https://github.com/ZarscoLTD/vscode-mirror-theme/issues"
+  },
+  "keywords": [
+    "theme",
+    "glass",
+    "light",
+    "frosted",
+    "zarsx"
+  ],
+  "galleryBanner": {
+    "color": "#eef3fb",
+    "theme": "light"
+  }
+}
