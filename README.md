@@ -25,7 +25,7 @@ Marketplace / Open VSX: search "Zarsx Mirror Theme". From a file: `code --instal
 VS Code 1.80 or newer (also VSCodium, Cursor and other VS Code based editors).
 
 ## Pairs well with
-The Zarsx Mirror look in Insights by Zarsx (Settings > Look > Mirror) and in Vibe, so your editor, browser and business app match.
+The Mirror look of Insights by Zarsx, so your editor and your business app match.
 
 ## Support
 https://insights.zarsx.in/contact. Made by Zars Company (ZARSCO).
