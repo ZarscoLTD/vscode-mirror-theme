@@ -21,3 +21,11 @@ Marketplace / Open VSX: search "Zarsx Mirror Theme". From a file: `code --instal
 
 ## Build
 `python3 scripts/make-theme.py` regenerates themes/, then `npx @vscode/vsce package`.
+## Requirements
+VS Code 1.80 or newer (also VSCodium, Cursor and other VS Code based editors).
+
+## Pairs well with
+The Zarsx Mirror look in Insights by Zarsx (Settings > Look > Mirror) and in Vibe, so your editor, browser and business app match.
+
+## Support
+https://insights.zarsx.in/contact. Made by Zars Company (ZARSCO).
